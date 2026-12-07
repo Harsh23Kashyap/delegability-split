@@ -1,0 +1,31 @@
+{
+ "passed": true,
+ "failed": [],
+ "corruption": [
+  {
+   "name": "reorder: swap ci95 bounds and survey row counts",
+   "rejected": true
+  },
+  {
+   "name": "score change: D + 0.0001",
+   "rejected": true
+  },
+  {
+   "name": "score change: one Table 2 r + 0.001",
+   "rejected": true
+  },
+  {
+   "name": "membership change: one cohort task removed from the data",
+   "rejected": true
+  },
+  {
+   "name": "label flip: one cohort response label mirrored (label -> 5 - label, labels 1 to 4)",
+   "rejected": true
+  },
+  {
+   "name": "verdict changed",
+   "rejected": true
+  }
+ ],
+ "D": 0.282829901758914
+}

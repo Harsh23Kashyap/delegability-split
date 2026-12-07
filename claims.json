@@ -1,0 +1,187 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 50 tasks (247 personal and 249 expert responses), the within-task correlation of machine ability with the delegation level is 0.509 and of social skills is -0.226.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/endpoint/t_machine_ability",
+    "results/eval/eval.json#/endpoint/s_social_skills",
+    "results/eval/eval.json#/rows",
+    "results/eval/eval.json#/cohort_tasks"
+   ],
+   "display_values": [
+    "50",
+    "247",
+    "249",
+    "0.509",
+    "-0.226"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The primary endpoint D is 0.283, with a 95% task bootstrap interval of 0.185 to 0.372 (2000 resamples), so the lower bound clears the preset 0.10 target and the verdict is supports.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/endpoint/D",
+    "results/eval/eval.json#/ci95",
+    "results/eval/eval.json#/verdict",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.283",
+    "95%",
+    "0.185",
+    "0.372",
+    "2000",
+    "0.10"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "None of 1000 within-task label shuffles reached the observed D, giving a permutation p of 1/1001 = 0.001, the smallest possible.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/perm_p",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "1000",
+    "1/1001",
+    "0.001"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "For social skills the between-task correlation is -0.456 against -0.226 within tasks, so it behaves more like a task property.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/mechanism_check"
+   ],
+   "display_values": [
+    "-0.456",
+    "-0.226"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Social skills keeps a within-task correlation of -0.226, about half its between-task value, so the split is a difference in degree.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/mechanism_check"
+   ],
+   "display_values": [
+    "-0.226"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "An independent validator passed 29 of 29 checks, matched D to 1e-9 and rejected 6 of 6 planted corruptions; its own bootstrap gave 0.182 to 0.377.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/eval-validation.json"
+   ],
+   "display_values": [
+    "29",
+    "1e-9",
+    "6",
+    "0.182",
+    "0.377"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "A clean rerun reproduced all 70 fields and wrote a byte-identical file.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json"
+   ],
+   "display_values": [
+    "70"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On the cohort, machine ability correlates 0.549 (paper 0.520) personal and 0.564 (paper 0.593) expert; value alignment 0.528 (0.481) and 0.484 (0.522).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/table2",
+    "BASELINE_FIDELITY.md",
+    "SOURCES.md"
+   ],
+   "display_values": [
+    "0.549",
+    "0.520",
+    "0.564",
+    "0.593",
+    "0.528",
+    "0.481",
+    "0.484",
+    "0.522"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Social skills correlates -0.277 (paper -0.303) personal and -0.336 (paper -0.294) expert; creativity -0.215 (-0.223) and -0.256 (-0.290).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/table2",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "-0.277",
+    "-0.303",
+    "-0.336",
+    "-0.294",
+    "-0.215",
+    "-0.223",
+    "-0.256",
+    "-0.290"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Krippendorff alpha nominal / ordinal / interval is 0.029 / 0.110 / 0.107 personal and 0.097 / 0.182 / 0.174 expert, against the paper's 0.063 and 0.174 on all tasks with the level not stated.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/eval.json#/alpha",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "0.029",
+    "0.110",
+    "0.107",
+    "0.097",
+    "0.182",
+    "0.174",
+    "0.063"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The 20-task development baseline passed 6 of 8 preset checks; both failures were in the expert survey.",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/baseline-dev/baseline.json"
+   ],
+   "display_values": [
+    "20",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The full 100-task Table 2 reproduction and the per-survey within-task correlations are unrun.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/eval/eval.json"
+   ],
+   "display_values": [
+    "100"
+   ]
+  }
+ ]
+}

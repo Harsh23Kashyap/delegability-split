@@ -1,0 +1,112 @@
+{
+ "pairs": [
+  {
+   "name": "light text on bg",
+   "fg": "#1f1b24",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on bg",
+   "fg": "#57515d",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text and our dot on bg",
+   "fg": "#591659",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light chart axis and paper ring on bg",
+   "fg": "#857e8b",
+   "bg": "#fbfaf7",
+   "kind": "ui"
+  },
+  {
+   "name": "light text on surface",
+   "fg": "#1f1b24",
+   "bg": "#f2eee8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on surface",
+   "fg": "#57515d",
+   "bg": "#f2eee8",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text and our dot on surface",
+   "fg": "#591659",
+   "bg": "#f2eee8",
+   "kind": "text"
+  },
+  {
+   "name": "light chart axis and paper ring on surface",
+   "fg": "#857e8b",
+   "bg": "#f2eee8",
+   "kind": "ui"
+  },
+  {
+   "name": "light button label on accent",
+   "fg": "#fbfaf7",
+   "bg": "#591659",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on bg",
+   "fg": "#ece8ef",
+   "bg": "#17141a",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on bg",
+   "fg": "#b5aeba",
+   "bg": "#17141a",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text and our dot on bg",
+   "fg": "#dcaadc",
+   "bg": "#17141a",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart axis and paper ring on bg",
+   "fg": "#837b89",
+   "bg": "#17141a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on surface",
+   "fg": "#ece8ef",
+   "bg": "#211d25",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on surface",
+   "fg": "#b5aeba",
+   "bg": "#211d25",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text and our dot on surface",
+   "fg": "#dcaadc",
+   "bg": "#211d25",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart axis and paper ring on surface",
+   "fg": "#837b89",
+   "bg": "#211d25",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button label on accent",
+   "fg": "#17141a",
+   "bg": "#dcaadc",
+   "kind": "text"
+  }
+ ]
+}

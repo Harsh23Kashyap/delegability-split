@@ -1,0 +1,9 @@
+{
+ "slug": "delegability-split",
+ "institution": "University of Chicago",
+ "area": "human-centered AI",
+ "accent": "#591659",
+ "type_pairing": "Iowan Old Style headings / Avenir Next text / Menlo figures",
+ "archetype": "split first screen: question and verdict beside one saved factor case, then a framework-factor bench with factor picker, survey switch, paired paper-versus-ours dot rows, step-through and export, then closed disclosures",
+ "signature": "paired dot rows on a shared correlation axis: hollow ring for the paper value, filled dot for our cohort value, one row per survey"
+}

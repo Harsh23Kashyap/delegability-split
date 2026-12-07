@@ -1,0 +1,5 @@
+# Structural numbers that are not results: publication year, arXiv id, chart axis ticks.
+2019
+1902.03245
+0
+0.4

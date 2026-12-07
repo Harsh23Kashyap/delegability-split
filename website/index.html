@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Task delegability, split within and between tasks</title>
+  <meta name="description" content="A reproduction of the task delegability survey (Lubars and Tan, NeurIPS 2019) on a held-out task cohort, and a test of which factors still track delegation among people rating the same task.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of Lubars and Tan, NeurIPS 2019</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file may be missing or damaged, or the connection dropped.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden></div>
+  </main>
+  <footer class="foot">
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Ask not what AI can do, but what AI should do: Towards a framework of task delegability" (Lubars and Tan, NeurIPS 2019); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

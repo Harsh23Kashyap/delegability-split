@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["delegability-bench"],
+  "steps": [
+    {"name": "pick social skills", "actions": [{"click": "label[data-factor=s_social_skills]"}], "expect": [{"text": ["#readout", "Social skills, personal survey"]}, {"count": ["#chart [data-row]", 2]}]},
+    {"name": "switch to expert survey", "actions": [{"click": "label[data-survey=expert]"}], "expect": [{"text": ["#readout", "Social skills, expert survey"]}, {"count": ["#chart [data-row]", 1]}]},
+    {"name": "compare with machine ability", "actions": [{"select": ["#compare", "t_machine_ability"]}], "expect": [{"count": ["#chart [data-row]", 2]}, {"count": ["#rows tr", 2]}, {"text": ["#evidence", "C8"]}]},
+    {"name": "open the paper section", "actions": [{"click": "#paper summary"}], "expect": [{"visible": "#paper p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["light", "dark"],
+  "export": {"before": [{"click": "label[data-factor=s_creativity]"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

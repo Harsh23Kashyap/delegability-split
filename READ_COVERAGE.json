@@ -1,0 +1,9 @@
+{"paper": {"title": "Ask not what AI can do, but what AI should do: Towards a framework of task delegability", "version": "arXiv 1902.03245v2", "url": "https://arxiv.org/abs/1902.03245", "pdf_sha256": "f581525e1acc7e2233f90861480f3707e5c104664536a4316d5294f464527d82"},
+ "depth": "express",
+ "sections_read": ["Abstract", "1 Introduction", "2 Related Work", "3 A Framework for Task Delegability", "4.1 A Dataset of Tasks", "4.2 Survey Results", "4.3 Case Studies", "5 Concluding Discussion (Implications, Limitations)"],
+ "pages_total": 19, "pages_read": 8, "pages_skimmed": 11,
+ "pages_skimmed_detail": "pages 9 to 11 references; pages 12 to 19 supplementary material (A Component Correlations, B Task Selection, task list, survey wording), skimmed only",
+ "figures_total": 3, "figures_inspected": ["Figure 1 (text)", "Figure 2a to 2d (page 6 rendered as an image)", "Table 1", "Table 2", "Table 3", "Table 4"],
+ "code": {"repo": "https://github.com/delegability/data", "commit": "d2a800a5d1cd87c7c849ddd91aba128dfc39d1c6", "license": "none stated", "files_read": [{"path": "README.md", "lines": 112}]},
+ "excluded": [{"path": "Supplementary Figure 3 (component correlation graphs)", "reason": "not part of the reproduced result; skimmed"}],
+ "open_questions": ["The CSV label is inverted (4 = Human only, 1 = AI only per the data README) relative to the paper (1 = Human only); the sign of Table 2 correlations must be checked against this.", "Table 2 marks interpretability as 'Process' and the paper flips it only for coherence analysis (Fig. 2c, 2d), not for Table 2; confirm the unflipped column reproduces NS.", "The paper does not state how Krippendorff alpha was computed (nominal or ordinal, unit of agreement); both variants need trying."]}

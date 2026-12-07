@@ -1,0 +1,12 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T09:54:01+0530",
+ "files": {
+  "PROTOCOL.md": "1bb334fb1ca705ca9f3bccdf2d3b2d6a361083482672765c5154edc6276eff11",
+  "environment/pyproject.toml": "327707c6269a70eda9eb59fee07b2934aa0b397fe9f26e93d0b4d80b6de78fc4",
+  "environment/uv.lock": "7f16486adf74cc435250a1f7fde3b799211909ad803f02c753ea32a54f66dd3e",
+  "scripts/run_eval.py": "1b2babf1caaee7b6289090cd12ea8a3539cb4587d12dd82f327719d3822caf5c",
+  "src/delegability.py": "19569cc024ab5f31f73e485fa64626b264990b03f39f669eb275dab66287553f",
+  "tests/test_delegability.py": "32e38b1ed5484c081b56ed81273f6cdcd4101065c58043438b9c0fb7e5e98451"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/launch_eval.py",
+ "started": "2026-12-02T09:55:32+05:30",
+ "finished": "2026-12-02T09:58:03+05:30",
+ "exit_code": 0,
+ "outputs": [
+  "results/eval/eval.json",
+  "results/eval/progress.jsonl",
+  "results/eval/receipt.json.gz",
+  "results/eval-launch.log"
+ ],
+ "receipts": 1,
+ "note": "launch_eval.py wraps the sealed runner scripts/run_eval.py in one receipt; queued on the shared heavy lock until 09:57:48, runner took 14.7 s"
+}

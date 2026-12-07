@@ -1,0 +1,83 @@
+{
+ "full_row_counts": {
+  "personal": 495,
+  "expert": 497
+ },
+ "dev_tasks": 20,
+ "surveys": {
+  "personal": {
+   "n": 100,
+   "r": {
+    "m_important": -0.0077,
+    "m_intrinsic": 0.0653,
+    "m_learning": -0.0558,
+    "s_social_skills": -0.3037,
+    "s_creativity": -0.327,
+    "d_abilities": 0.0566,
+    "d_effort": -0.0914,
+    "d_expertise": -0.0988,
+    "r_uncertainty": -0.1277,
+    "r_accountable": -0.2056,
+    "r_impact": -0.0939,
+    "t_machine_ability": 0.4645,
+    "t_values": 0.4208,
+    "t_process": -0.1868
+   },
+   "p_bonf": {
+    "m_important": 1.0,
+    "m_intrinsic": 1.0,
+    "m_learning": 1.0,
+    "s_social_skills": 0.0533,
+    "s_creativity": 0.0224,
+    "d_abilities": 1.0,
+    "d_effort": 1.0,
+    "d_expertise": 1.0,
+    "r_uncertainty": 1.0,
+    "r_accountable": 1.0,
+    "r_impact": 1.0,
+    "t_machine_ability": 2.82e-05,
+    "t_values": 0.000326,
+    "t_process": 1.0
+   },
+   "alpha": {
+    "nominal": 0.0191,
+    "ordinal": -0.0291,
+    "interval": -0.0255
+   }
+  },
+  "expert": {
+   "n": 98,
+   "r": {
+    "s_social_skills": -0.1133,
+    "s_creativity": -0.1966,
+    "d_abilities": -0.2887,
+    "d_effort": -0.2776,
+    "d_expertise": -0.1521,
+    "r_uncertainty": -0.0924,
+    "r_accountable": -0.2525,
+    "r_impact": -0.1556,
+    "t_machine_ability": 0.5794,
+    "t_values": 0.5079,
+    "t_process": 0.2146
+   },
+   "p_bonf": {
+    "s_social_skills": 1.0,
+    "s_creativity": 1.0,
+    "d_abilities": 0.0986,
+    "d_effort": 0.141,
+    "d_expertise": 1.0,
+    "r_uncertainty": 1.0,
+    "r_accountable": 0.304,
+    "r_impact": 1.0,
+    "t_machine_ability": 1.02e-08,
+    "t_values": 2.34e-06,
+    "t_process": 0.845
+   },
+   "alpha": {
+    "nominal": 0.032,
+    "ordinal": 0.1843,
+    "interval": 0.1727
+   }
+  }
+ }
+}

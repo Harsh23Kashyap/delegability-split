@@ -1,0 +1,2 @@
+{"event": "start", "at": "2026-12-02T09:57:48+05:30", "cmd": ["environment/.venv/bin/python", "scripts/run_eval.py"]}
+{"event": "end", "at": "2026-12-02T09:58:03+05:30", "returncode": 0, "seconds": 14.718, "timed_out": false}

@@ -1,0 +1,213 @@
+{
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/eval/eval.json": "ba3c60e8deb6227aae76ba5307d5dbfd87ddb4713eaf32aabd621a97526ea092",
+  "private/src/delegability-data/anon-cleaned-results-personal.csv": "890c01a5fa64b7ff6b3eeb344d2a93c52f39d3aceafb6d7bc925074cc411472b",
+  "private/src/delegability-data/anon-cleaned-results-expert.csv": "58d63c1225a6bfb5820494cbbe303b6162ea99103eafc8a326558ad7179ba6d2"
+ },
+ "passed": true,
+ "tolerance": "1e-9 absolute for recomputed values; 0.02 for the independent bootstrap bounds",
+ "checks": [
+  {
+   "name": "sha256 personal csv matches FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sha256 expert csv matches FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort size 50 tasks",
+   "ok": true,
+   "detail": "reported 50, recomputed 50"
+  },
+  {
+   "name": "rows per survey",
+   "ok": true,
+   "detail": "reported [247, 249], recomputed [247, 249]"
+  },
+  {
+   "name": "endpoint t_machine_ability",
+   "ok": true,
+   "detail": "reported 0.5090978425178725, recomputed 0.5090978425178725"
+  },
+  {
+   "name": "endpoint s_social_skills",
+   "ok": true,
+   "detail": "reported -0.2262679407589585, recomputed -0.2262679407589585"
+  },
+  {
+   "name": "endpoint D",
+   "ok": true,
+   "detail": "reported 0.282829901758914, recomputed 0.282829901758914"
+  },
+  {
+   "name": "identity D = t - |s|",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ci ordered and contains D",
+   "ok": true,
+   "detail": "[0.18475225233781847, 0.371852517460996]"
+  },
+  {
+   "name": "half_width = (hi - lo) / 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict follows protocol rule",
+   "ok": true,
+   "detail": "reported supports, rule gives supports"
+  },
+  {
+   "name": "perm_p on the 1/1001 grid",
+   "ok": true,
+   "detail": "0.000999000999000999"
+  },
+  {
+   "name": "ci bounds within 0.02 of an independent bootstrap",
+   "ok": true,
+   "detail": "independent (0.18215947464264176, 0.3770321273809768), seed 12345, 2000 resamples"
+  },
+  {
+   "name": "mechanism within = social within-task r",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism between-task r",
+   "ok": true,
+   "detail": "reported -0.45629985165258913, recomputed -0.456299851652589"
+  },
+  {
+   "name": "mechanism passes flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "table2 personal component set",
+   "ok": true,
+   "detail": "14 reported, 14 recomputed"
+  },
+  {
+   "name": "table2 personal r and Bonferroni p (m = 25)",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "alpha personal nominal",
+   "ok": true,
+   "detail": "reported 0.028768098741988934, recomputed 0.028768098741989268"
+  },
+  {
+   "name": "alpha personal ordinal",
+   "ok": true,
+   "detail": "reported 0.11000286731812947, recomputed 0.11000286731812947"
+  },
+  {
+   "name": "alpha personal interval",
+   "ok": true,
+   "detail": "reported 0.10664335664335667, recomputed 0.10664335664335678"
+  },
+  {
+   "name": "table2 expert component set",
+   "ok": true,
+   "detail": "11 reported, 11 recomputed"
+  },
+  {
+   "name": "table2 expert r and Bonferroni p (m = 25)",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "alpha expert nominal",
+   "ok": true,
+   "detail": "reported 0.09656705359347995, recomputed 0.09656705359347995"
+  },
+  {
+   "name": "alpha expert ordinal",
+   "ok": true,
+   "detail": "reported 0.1818386327779159, recomputed 0.1818386327779159"
+  },
+  {
+   "name": "alpha expert interval",
+   "ok": true,
+   "detail": "reported 0.1737158722813512, recomputed 0.1737158722813512"
+  },
+  {
+   "name": "dev slice and cohort disjoint",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort tasks present in both surveys",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "each survey has >= 40 cohort tasks with >= 2 responses",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap ci95 bounds and survey row counts",
+   "rejected": true
+  },
+  {
+   "name": "score change: D + 0.0001",
+   "rejected": true
+  },
+  {
+   "name": "score change: one Table 2 r + 0.001",
+   "rejected": true
+  },
+  {
+   "name": "membership change: one cohort task removed from the data",
+   "rejected": true
+  },
+  {
+   "name": "label flip: one cohort response label mirrored (label -> 5 - label, labels 1 to 4)",
+   "rejected": true
+  },
+  {
+   "name": "verdict changed",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.282829901758914,
+  "endpoint": {
+   "t_machine_ability": 0.5090978425178725,
+   "s_social_skills": -0.2262679407589585,
+   "D": 0.282829901758914
+  },
+  "rows": [
+   247,
+   249
+  ],
+  "cohort_tasks": 50,
+  "independent_bootstrap_ci95": [
+   0.18215947464264176,
+   0.3770321273809768
+  ],
+  "mechanism_between": -0.456299851652589,
+  "alpha": {
+   "personal": {
+    "nominal": 0.028768098741989268,
+    "ordinal": 0.11000286731812947,
+    "interval": 0.10664335664335678
+   },
+   "expert": {
+    "nominal": 0.09656705359347995,
+    "ordinal": 0.1818386327779159,
+    "interval": 0.1737158722813512
+   }
+  }
+ }
+}

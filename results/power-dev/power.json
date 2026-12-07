@@ -1,0 +1,40 @@
+{
+ "dev_tasks": 20,
+ "endpoint": {
+  "t_machine_ability": 0.404955038085514,
+  "s_social_skills": -0.11509827334469724,
+  "D": 0.28985676474081673
+ },
+ "boot_se": 0.07388577329064076,
+ "boot_ci95": [
+  0.12320718324991274,
+  0.4121118966126976
+ ],
+ "half_width_floor": 0.1,
+ "tasks_needed": 42,
+ "cohort_tasks": 50,
+ "held_out_tasks": 80,
+ "projected_half_width_at_cohort": 0.09158975347025344,
+ "decompose_dev": {
+  "personal": {
+   "t_machine_ability": {
+    "within": 0.38251381514194466,
+    "between": 0.7779892387935378
+   },
+   "s_social_skills": {
+    "within": -0.18361288883424848,
+    "between": -0.7063263533529304
+   }
+  },
+  "expert": {
+   "t_machine_ability": {
+    "within": 0.4350748922805149,
+    "between": 0.8220462714921527
+   },
+   "s_social_skills": {
+    "within": -0.04044058205403603,
+    "between": -0.26227044859961424
+   }
+  }
+ }
+}
